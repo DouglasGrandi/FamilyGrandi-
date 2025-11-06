@@ -1,0 +1,16 @@
+{
+  "songs": [
+    {
+      "id": "FILE_ID_1",
+      "title": "Evidências",
+      "artist": "Chitãozinho & Xororó",
+      "url": "https://drive.google.com/uc?export=download&id=FILE_ID_1"
+    },
+    {
+      "id": "FILE_ID_2",
+      "title": "Tempo Perdido",
+      "artist": "Legião Urbana",
+      "url": "https://drive.google.com/uc?export=download&id=FILE_ID_2"
+    }
+  ]
+}
